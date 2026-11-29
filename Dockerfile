@@ -12,7 +12,7 @@ FROM eclipse-temurin:21-jre
 WORKDIR /app
 COPY --from=construir /app/build/libs/*.jar app.jar
 
-# Credenciales de Neon (la API las lee de este archivo, igual que en tu computador)
+# Credenciales de Neon
 COPY --from=construir /app/.env .env
 
 # Render indica el puerto en la variable PORT
